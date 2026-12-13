@@ -1,3 +1,1 @@
-# foxloopapps.com ads.txt
-# AdSense 通過後，把下一行開頭的「# 」刪掉，並把 pub-0000000000000000 換成你的發布商 ID（AdSense → 帳戶 → 帳戶資訊）。
-# google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
+google.com, pub-3668687540691483, DIRECT, f08c47fec0942fa0
